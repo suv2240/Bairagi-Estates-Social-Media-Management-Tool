@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #1a3c5e;
+  --brand-light: #e8f0f8;
+  --accent: #c8a96e;
+}
+
+* { box-sizing: border-box; }
+body { background: #f8f9fa; color: #1a1a1a; font-family: 'Segoe UI', system-ui, sans-serif; }
+
+.sidebar-link {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 16px; border-radius: 8px;
+  font-size: 14px; color: #555; cursor: pointer;
+  transition: all 0.15s; text-decoration: none;
+  border-left: 3px solid transparent;
+}
+.sidebar-link:hover { background: #f0f4f8; color: #1a3c5e; }
+.sidebar-link.active { background: #e8f0f8; color: #1a3c5e; font-weight: 600; border-left-color: #1a3c5e; }
+
+.card { background: white; border-radius: 12px; border: 1px solid #eee; padding: 20px; }
+.metric-card { background: white; border-radius: 10px; border: 1px solid #eee; padding: 16px; }
+
+.badge { display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 11px; font-weight: 600; }
+.stage-pill { display: inline-block; padding: 4px 12px; border-radius: 99px; font-size: 12px; font-weight: 600; }
+
+.btn-primary { background: #1a3c5e; color: white; border: none; padding: 8px 18px; border-radius: 8px; font-size: 14px; cursor: pointer; font-weight: 500; }
+.btn-primary:hover { background: #15304d; }
+.btn-outline { background: white; color: #1a3c5e; border: 1px solid #1a3c5e; padding: 8px 18px; border-radius: 8px; font-size: 14px; cursor: pointer; font-weight: 500; }
+.btn-outline:hover { background: #e8f0f8; }
+
+input, select, textarea {
+  border: 1px solid #ddd; border-radius: 8px;
+  padding: 8px 12px; font-size: 14px; width: 100%;
+  outline: none; background: white;
+}
+input:focus, select:focus, textarea:focus { border-color: #1a3c5e; }
